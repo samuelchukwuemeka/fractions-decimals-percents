@@ -1,31 +1,18 @@
 <!DOCTYPE html>
 
-<html>
-    <head>       
+<html lang="en">
 
-        <!-- Global site tag (gtag.js) - Google Analytics -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-119891959-1"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag() {
-                dataLayer.push(arguments);
-            }
-            gtag('js', new Date());
+<head>
 
-            gtag('config', 'UA-119891959-1');
-        </script>
 
-        <script data-ad-client="ca-pub-9463984700780669" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-        
-        <meta name="google-site-verification" content="dq1XmHfXW0b3WlsawOYEk5yvgZDJ7CesBFu9QrSmHrs" />
-        <meta name="msvalidate.01" content="3EEBD9006AA36E19F3501CC431FCA6CB" />
-        <title>Fractions, Decimals, and Percentages Calculators</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fractions, Decimals, and Percentages Calculators</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <meta name="description" content="Samuel Dominic Chukwuemeka gives all the credit to our LORD and GOD, JESUS CHRIST. We are experts in the calculators for fractions, decimals, and percentages." />
+    <meta name="description"
+        content="Samuel Dominic Chukwuemeka gives all the credit to our LORD and GOD, JESUS CHRIST. We are experts in the calculators for fractions, decimals, and percentages.">
 
-        <meta name="keywords" content="samuel chukwuemeka, samuel dominic chukwuemeka, samdom for peace, math, mathematics, 
+    <meta name="keywords" content="samuel chukwuemeka, samuel dominic chukwuemeka, samdom for peace, math, mathematics, 
               natural number, counting number, whole number, fraction, numerator, denominator, 
               proper fraction, improper fraction, rational number, integer, mixed number, decimal, 
               terminating decimal, exact decimal, repeating decimal, recurring decimal, irrational number,
@@ -37,802 +24,983 @@
               prime factorization, left hand side (LHS), right hand side (RHS), percent, percentages,
               ratio, arithmetic, arithmetic operators, augend, addend, minuend, subtrahend, multiplier, 
               multiplicand, factor, dividend, divisor, positive, negative, nonpositive, nonnegative, 
-              constant, number, variable, term, equal, equality, algebra, ratios"/>
+              constant, number, variable, term, equal, equality, algebra, ratios">
 
-        <link href="styles/calculators.css" rel="stylesheet" type="text/css" media="all">
+    <link href="styles/calculators.css" rel="stylesheet" type="text/css" media="all">
 
-        <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">       
-    </head>
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
+</head>
 
-    <body>
+<body>
 
-        <!-- Quotes -->
-        <div class="w3-container w3-padding-64 cornsilk" id="quotes">
-            <div class="w3-center w3-padding-32">
-                <button class="solutions" onclick="solutions('solutionQuotes')">Quotes of the Day</button>
-            </div>
-            <div class="result w3-content" id="solutionQuotes">
-                <p>
-                    <q>
-                        If there is one prayer that you should <b>pray/sing</b> every day and every hour, it is the 
-                        <a href="https://www.samdomforpeace.com/Theology/prayer.html" target="_blank">LORD's prayer (Our FATHER in Heaven prayer)</a> <br>
-                        It is the <b>most powerful prayer</b>.
-                        A <b>pure heart</b>, a <b>clean mind</b>, and a <b>clear conscience</b> is necessary for it.
-                    </q> - Samuel Dominic Chukwuemeka
-                </p>
-                <p class="quote" id="messages10"><q>For in GOD we live, and move, and have our being.</q> - Acts 17:28</p>
-                <p><q>The <b>Joy</b> of a <b>Teacher</b> is the <b>Success</b> of his <b>Students.</b></q> - Samuel Dominic Chukwuemeka</p>
-            </div>
+    <!-- Quotes -->
+    <div class="w3-container w3-padding-64 cornsilk" id="quotes">
+        <div class="w3-center w3-padding-32">
+            <button class="solutions" onclick="solutions('solutionQuotes')">Quotes of the Day</button>
         </div>
-        <!-- End Quotes -->
-
-        <!-- Navigation Bar -->
-        <p class="w3-center w3-padding-16">
-            <a href="https://fractions-decimals-percents.appspot.com" target="_blank" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Home</a>
-            <a href="#fractions" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Fractions</a>
-            <a href="#decimals" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Decimals</a>
-            <a href="#percents" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Percents</a>
-            <a href="#graphingCalculatorTI84" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">TI-84 Graphing Calculator</a>
-            <a href="https://www.chukwuemekasamuel.com/portfolios.html" target="_blank" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Other Calculators</a>
-        </p>
-        <!-- End Navigation Bar -->
-
-
-        <!-- Greetings -->
-        <div class="w3-container w3-padding-64 bisque" id="welcome">
-            <h1>Fractions, Decimals, and Percents Calculators</h1>
+        <div class="result w3-content" id="solutionQuotes">
             <p>
-                <a href="http://www.fractions-decimals-percents.appspot.com" title="Samuel Chukwuemeka">
-                    <img src="images/samueldominicchukwuemeka.png" alt="Samuel Dominic Chukwuemeka" class="image">
-                </a>
-                <span id="greetings"></span> <br>
-                I greet you this day, <script>document.write(Date() + ".");</script> 
-                <br><br>
-                <u>NOTE:</u> <br>
-                <b>
-                    (1.) Please solve the questions on your own before checking your answers with the calculators. <br>
-                    (2.) Please do not use a comma. <br>
-                    (3.) You may need to refresh your Internet browser after each calculations (especially for the Calculators for Percents).
-                </b> 
-                <br><br>
-                I wrote the codes for some of the calculators using JavaScript, a client-side scripting language. <br>
-                I used AJAX (Asynchronous JavaScript) library for the rest of the calculators. <br>
-                Please use the latest/updated Internet browsers. The calculators should work. <br>
-                Comments, ideas, areas of improvement, questions, and constructive criticisms are welcome. <br>
-                If you are my student, please do not contact me here. Contact me via the school's system. <br>
-                Thank you for visiting.
-                <br><br>
-                <strong>Samuel Dominic Chukwuemeka</strong> (Samdom For Peace) 
-                <span style="font-size: medium">B.Eng., A.A.T, M.Ed., M.S</span>
+                <q>
+                    If there is one prayer that you should <b>pray/sing</b> every day and every hour, it is the
+                    <a href="https://www.samdomforpeace.com/Theology/prayer.html" target="_blank">LORD's prayer (Our
+                        FATHER in Heaven prayer)</a> <br>
+                    It is the <b>most powerful prayer</b>.
+                    A <b>pure heart</b>, a <b>clean mind</b>, and a <b>clear conscience</b> is necessary for it.
+                </q> - Samuel Dominic Chukwuemeka
             </p>
+            <p class="quote" id="messages10"><q>For in GOD we live, and move, and have our being.</q> - Acts 17:28</p>
+            <p><q>The <b>Joy</b> of the <b>Teacher</b> is the <b>Success</b> of the <b>Students.</b></q> - Samuel
+                Dominic Chukwuemeka</p>
         </div>
-        <!-- End Greetings -->
+    </div>
+    <!-- End Quotes -->
+
+    <!-- Navigation Bar -->
+    <p class="w3-center w3-padding-16">
+        <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents/" target="_blank"
+            class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Home</a>
+        <a href="#fractions" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Fractions</a>
+        <a href="#decimals" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Decimals</a>
+        <a href="#percents" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Percents</a>
+        <a href="#graphingCalculatorTI84" class="w3-button w3-black w3-round w3-padding w3-hover-yellow">TI-84 Graphing
+            Calculator</a>
+        <a href="https://chukwuemekasamuel.com/portfolio.html" target="_blank"
+            class="w3-button w3-black w3-round w3-padding w3-hover-yellow">Other Calculators</a>
+    </p>
+    <!-- End Navigation Bar -->
 
 
-        <!-- Page Content -->
-        <div class="w3-content" style="max-width:1500px"> 
+    <!-- Greetings -->
+    <div class="w3-container w3-padding-64 bisque" id="welcome">
+        <h1>Fractions, Decimals, and Percents Calculators</h1>
+        <p>
+            <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents/" title="Samuel Chukwuemeka">
+                <img src="images/samueldominicchukwuemeka.png" alt="Samuel Dominic Chukwuemeka" class="image">
+            </a>
+            <span id="greetings"></span> <br>
+            I greet you this day,
+            <script>document.write(Date() + ".");</script>
+            <br><br>
+            <u>NOTE:</u> <br>
+            <b>
+                (1.) Please solve the questions on your own before checking your answers with the calculators. <br>
+                (2.) Please do not use a comma. <br>
+                (3.) You may need to refresh your Internet browser after each calculations (especially for the
+                Calculators for Percents).
+            </b>
+            <br><br>
+            I wrote the codes for some of the calculators using JavaScript, a client-side scripting language. <br>
+            I used AJAX (Asynchronous JavaScript) library for the rest of the calculators. <br>
+            Please use the latest/updated Internet browsers. The calculators should work. <br>
+            Comments, ideas, areas of improvement, questions, and constructive criticisms are welcome. <br>
+            If you are my student, please do not contact me here. Contact me via the school's system. <br>
+            Thank you for visiting.
+            <br><br>
+            <strong>Samuel Dominic Chukwuemeka</strong> (Samdom For Peace)
+            <span style="font-size: medium">B.Eng., A.A.T, M.Ed., M.S</span>
+        </p>
+    </div>
+    <!-- End Greetings -->
 
-            <!-- Fractions -->
-            <div class="w3-container w3-hide-small w3-padding-16" id="fractions" style="max-width:1500px">
-                <div>
-                    <h2>Calculators for Fractions</h2>
-                    <div class="w3-bar w3-black">
-                        <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'GCF');">Greatest Common Factor</button>
-                        <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'LCM');">Least Common Multiple</button>
-                        <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'SolveFractions');">Solve Fractions</button>
-                    </div>
 
-                    <!-- Tab 1 -->
-                    <!-- GCF Calculator -->
-                    <div id="GCF" class="w3-container w3-white w3-padding-16 myLink">
-                        <h3>Greatest Common Factor (GCF) Calculator</h3>
-                        <form id="gcfArray" class="w3-center">
-                            <p><label for="array1GCF">The GCF of = </label><textarea name="array1GCF" id="array1GCF" placeholder="Type the numbers. Separate each number with a comma. Do not put a period at the end." required></textarea></p>
-                            =
-                            <p class="array"><label for="answerGCF"></label><input type="text" name="answerGCF" id="answerGCF" autocomplete="off" readonly="" placeholder="Answer"></p>
+    <!-- Page Content -->
+    <div class="w3-content" style="max-width:1500px">
 
-                            <p><button onclick="gcfArray()">Calculate</button>
-                                <input type="reset" value="Reset">
-                            </p>                                                                        
-                        </form>
-                    </div>
-                    <!-- End GCF Calculator -->
-                    
-                    <!-- LCM Calculator -->
-                    <div id="LCM" class="w3-container w3-white w3-padding-16 myLink">
-                        <h3>Least Common Multiple (LCM) Calculator</h3>
-                        <form id="lcmArray" class="w3-center">
-                            <p><label for="array1LCM">The LCM of = </label><textarea name="array1LCM" id="array1LCM" placeholder="Type the numbers. Separate each number with a comma. Do not put a period at the end." required></textarea></p>
-                            =
-                            <p class="array"><label for="answerLCM"></label><input type="text" name="answerLCM" id="answerLCM" autocomplete="off" readonly="" placeholder="Answer"></p>
-
-                            <p><button onclick="lcmArray()">Calculate</button>
-                                <input type="reset" value="Reset">
-                            </p>                                                                        
-                        </form>
-                    </div>
-                    <!-- End LCM Calculator -->
-                    
-                    <!-- Operations with Fractions Calculator -->
-                    <div id="SolveFractions" class="w3-container w3-white w3-padding-16 myLink">
-                        <h3>Solve Fractions Calculator</h3>
-                        <ul class="w3-ul">
-                            <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Fractions Calculator</li>
-                            <li class="w3-padding-16 w3-center">All outputs/answers are in integers or the simplified forms of fractions.</li>
-                            <li class="w3-padding-16 w3-center">When you input fractions, please type only proper fractions or improper fractions.</li>
-                            <li class="w3-padding-16 w3-center"><b>For mixed numbers</b>, please put the "plus" sign between the integer and the proper fraction.</li>
-                            <li class="w3-padding-16 w3-center">Example: $2\dfrac{3}{4}$ should be typed as 2+3/4</li>
-                            <li class="w3-padding-16 w3-center"><b>Convert a decimal to a fraction</b>: Just type the decimal and click the "Calculate" button</li>
-                            <li class="w3-padding-16 w3-center">Example: 0.25 should give $\dfrac{1}{4}$.</li>
-                            <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">It follows the order of operations</li>
-                            <li class="w3-padding-16 w3-center">Example: 3 + $\dfrac{5}{9}$ - 0.7 * $\dfrac{2}{5}$ (written as 3 + 5/9 - 0.7 * 2/5) should give $\dfrac{737}{225}$</li>
-                            <li class="w3-padding-16 w3-center"><b>Divide fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">Use parenthesis appropriately</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{(2 + 3)}{4}$ written as ((2 + 3) / 4) should give $\dfrac{5}{4}$.</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div \dfrac{5}{3}$ (written as (3/5) / (5/3)) should give $\dfrac{9}{25}$</li>
-                            <li class="w3-padding-16 w3-center">Example: $3 \div 0.3$ (written as 3 / 0.3) should give $10$</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div 0.3$ (written as (3/5) / 0.3) should give $2$</li>
-                            <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply, and Divide fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">Use parenthesis appropriately for the division</li>
-                            <li class="w3-padding-16 w3-center">Example: $-\dfrac{5}{12} + \left(\dfrac{3}{5} \div \dfrac{7}{10}\right)$ written as (-5/12) + ((3/5) / (7/10)) should give $\dfrac{37}{84}$</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{4} * 4(2 + 7) \div -\dfrac{1}{2} * -\dfrac{1}{3}$ written as (3/4) - 4*(2 + 7) / (-1/2)*(-1/3) should give $-\dfrac{93}{4}$</li>
-                            <li></li>
-                        </ul>
-                        <form id="addSubtractMultiplyDivide" class="w3-center">
-                            <p><label for="operations"></label><textarea name="operations" id="operations" placeholder="You can add, subtract, multiply, and divide any number, decimal, and/or fraction." required></textarea></p>
-                                                         =
-                            <p class="array"><label for="answerOperations"></label><input type="text" name="answerOperations" id="answerOperations" autocomplete="off" readonly="" placeholder="Answer"></p>
-                            
-                            <p><button onclick="addSubtractMultiplyDivide()">Calculate</button>
-                                <input type="reset" value="Reset">
-                            </p>                                                                        
-                        </form>
-                    </div>
-                    <!-- End Operations with Fractions Calculator -->
-                    <!-- End Tab 1 -->
+        <!-- Fractions -->
+        <div class="w3-container w3-hide-small w3-padding-16" id="fractions" style="max-width:1500px">
+            <div>
+                <h2>Calculators for Fractions</h2>
+                <div class="w3-bar w3-black">
+                    <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'GCF');">Greatest Common
+                        Factor</button>
+                    <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'LCM');">Least Common
+                        Multiple</button>
+                    <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'SolveFractions');">Solve
+                        Fractions</button>
                 </div>
+
+                <!-- Tab 1 -->
+                <!-- GCF Calculator -->
+                <div id="GCF" class="w3-container w3-white w3-padding-16 myLink">
+                    <h3>Greatest Common Factor (GCF) Calculator</h3>
+                    <form id="gcfArray" class="w3-center">
+                        <p><label for="array1GCF">The GCF of = </label><textarea name="array1GCF" id="array1GCF"
+                                placeholder="Type the numbers. Separate each number with a comma. Do not put a period at the end."
+                                required></textarea></p>
+                        =
+                        <p class="array"><label for="answerGCF"></label><input type="text" name="answerGCF"
+                                id="answerGCF" autocomplete="off" readonly="" placeholder="Answer"></p>
+
+                        <p><button onclick="gcfArray()">Calculate</button>
+                            <input type="reset" value="Reset">
+                        </p>
+                    </form>
+                </div>
+                <!-- End GCF Calculator -->
+
+                <!-- LCM Calculator -->
+                <div id="LCM" class="w3-container w3-white w3-padding-16 myLink">
+                    <h3>Least Common Multiple (LCM) Calculator</h3>
+                    <form id="lcmArray" class="w3-center">
+                        <p><label for="array1LCM">The LCM of = </label><textarea name="array1LCM" id="array1LCM"
+                                placeholder="Type the numbers. Separate each number with a comma. Do not put a period at the end."
+                                required></textarea></p>
+                        =
+                        <p class="array"><label for="answerLCM"></label><input type="text" name="answerLCM"
+                                id="answerLCM" autocomplete="off" readonly="" placeholder="Answer"></p>
+
+                        <p><button onclick="lcmArray()">Calculate</button>
+                            <input type="reset" value="Reset">
+                        </p>
+                    </form>
+                </div>
+                <!-- End LCM Calculator -->
+
+                <!-- Operations with Fractions Calculator -->
+                <div id="SolveFractions" class="w3-container w3-white w3-padding-16 myLink">
+                    <h3>Solve Fractions Calculator</h3>
+                    <ul class="w3-ul">
+                        <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Fractions
+                            Calculator</li>
+                        <li class="w3-padding-16 w3-center">All outputs/answers are in integers or the simplified forms
+                            of fractions.</li>
+                        <li class="w3-padding-16 w3-center">When you input fractions, please type only proper fractions
+                            or improper fractions.</li>
+                        <li class="w3-padding-16 w3-center"><b>For mixed numbers</b>, please put the "plus" sign between
+                            the integer and the proper fraction.</li>
+                        <li class="w3-padding-16 w3-center">Example: $2\dfrac{3}{4}$ should be typed as 2+3/4</li>
+                        <li class="w3-padding-16 w3-center"><b>Convert a decimal to a fraction</b>: Just type the
+                            decimal and click the "Calculate" button</li>
+                        <li class="w3-padding-16 w3-center">Example: 0.25 should give $\dfrac{1}{4}$.</li>
+                        <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply fractions, integers, and
+                                decimals</b></li>
+                        <li class="w3-padding-16 w3-center">It follows the order of operations</li>
+                        <li class="w3-padding-16 w3-center">Example: 3 + $\dfrac{5}{9}$ - 0.7 * $\dfrac{2}{5}$ (written
+                            as 3 + 5/9 - 0.7 * 2/5) should give $\dfrac{737}{225}$</li>
+                        <li class="w3-padding-16 w3-center"><b>Divide fractions, integers, and decimals</b></li>
+                        <li class="w3-padding-16 w3-center">Use parenthesis appropriately</li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{(2 + 3)}{4}$ written as ((2 + 3) / 4)
+                            should give $\dfrac{5}{4}$.</li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div \dfrac{5}{3}$ (written as (3/5)
+                            / (5/3)) should give $\dfrac{9}{25}$</li>
+                        <li class="w3-padding-16 w3-center">Example: $3 \div 0.3$ (written as 3 / 0.3) should give $10$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div 0.3$ (written as (3/5) / 0.3)
+                            should give $2$</li>
+                        <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply, and Divide fractions, integers,
+                                and decimals</b></li>
+                        <li class="w3-padding-16 w3-center">Use parenthesis appropriately for the division</li>
+                        <li class="w3-padding-16 w3-center">Example: $-\dfrac{5}{12} + \left(\dfrac{3}{5} \div
+                            \dfrac{7}{10}\right)$ written as (-5/12) + ((3/5) / (7/10)) should give $\dfrac{37}{84}$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{4} * 4(2 + 7) \div -\dfrac{1}{2} *
+                            -\dfrac{1}{3}$ written as (3/4) - 4*(2 + 7) / (-1/2)*(-1/3) should give $-\dfrac{93}{4}$
+                        </li>
+                        <li></li>
+                    </ul>
+                    <form id="addSubtractMultiplyDivide" class="w3-center">
+                        <p><label for="operations"></label><textarea name="operations" id="operations"
+                                placeholder="You can add, subtract, multiply, and divide any number, decimal, and/or fraction."
+                                required></textarea></p>
+                        =
+                        <p class="array"><label for="answerOperations"></label><input type="text"
+                                name="answerOperations" id="answerOperations" autocomplete="off" readonly=""
+                                placeholder="Answer"></p>
+
+                        <p><button onclick="addSubtractMultiplyDivide()">Calculate</button>
+                            <input type="reset" value="Reset">
+                        </p>
+                    </form>
+                </div>
+                <!-- End Operations with Fractions Calculator -->
+                <!-- End Tab 1 -->
             </div>
-            <!-- End Fractions -->
+        </div>
+        <!-- End Fractions -->
 
-            <br><br><br><br>
-            <!-- Top of the Page -->
-            <div class="w3-container" style="position:relative">
-                <a href="https://fractions-decimals-percents.appspot.com/calculators.html" class="w3-button w3-xlarge w3-circle w3-black"
-                   style="position:absolute;top:-70px;right:24px">Top</a>
+        <br><br><br><br>
+        <!-- Top of the Page -->
+        <div class="w3-container" style="position:relative">
+            <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents/calculators.html"
+                class="w3-button w3-xlarge w3-circle w3-black" style="position:absolute;top:-70px;right:24px">Top</a>
+        </div>
+        <br><br><br><br>
+
+        <!-- Decimals -->
+        <div class="w3-container w3-hide-small w3-padding-16" id="decimals" style="max-width:1500px">
+            <div>
+                <h2>Calculators for Decimals</h2>
+                <div class="w3-bar w3-black">
+                    <button class="w3-bar-item w3-button tablink1"
+                        onclick="openLink1(event, 'SolveDecimals');">Decimals</button>
+                    <button class="w3-bar-item w3-button tablink1" onclick="openLink1(event, 'RoundDecimals');">Round
+                        Decimals</button>
+                </div>
+
+                <!-- Tab 2 -->
+                <!-- Solve Decimals -->
+                <div id="SolveDecimals" class="w3-container w3-white w3-padding-16 myLink1">
+                    <h3>Solve Decimals</h3>
+                    <ul class="w3-ul">
+                        <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Decimals
+                            Calculator</li>
+                        <li class="w3-padding-16 w3-center">All outputs/answers are in integers or decimals.</li>
+                        <li class="w3-padding-16 w3-center">When you input fractions, please type only proper fractions
+                            or improper fractions.</li>
+                        <li class="w3-padding-16 w3-center"><b>For mixed numbers</b>, please put the "plus" sign between
+                            the integer and the proper fraction.</li>
+                        <li class="w3-padding-16 w3-center">Example: $2\dfrac{3}{4}$ should be typed as 2+3/4.</li>
+                        <li class="w3-padding-16 w3-center"><b>Convert a fraction to a decimal</b>: Just type the
+                            fraction and click the "Calculate" button</li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{1}{4}$ (written as 1/4) should give 0.25
+                        </li>
+                        <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply fractions, integers, and
+                                decimals</b></li>
+                        <li class="w3-padding-16 w3-center">It follows the order of operations</li>
+                        <li class="w3-padding-16 w3-center">Example: $3 + \dfrac{5}{9} - 0.7 * \dfrac{2}{5}$ (written as
+                            3 + 5/9 - 0.7 * 2/5) should give $3.2755555555555556$</li>
+                        <li class="w3-padding-16 w3-center"><b>Divide fractions, integers, and decimals</b></li>
+                        <li class="w3-padding-16 w3-center">Use parenthesis appropriately</li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{(2 + 3)}{4}$ written as ((2 + 3) / 4)
+                            should give $1.25$.</li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div \dfrac{5}{3}$ (written as (3/5)
+                            / (5/3)) should give $0.36$</li>
+                        <li class="w3-padding-16 w3-center">Example: $3 \div 0.3$ (written as 3 / 0.3) should give $10$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div 0.3$ (written as (3/5) / 0.3)
+                            should give $2$</li>
+                        <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply, and Divide fractions, integers,
+                                and decimals</b></li>
+                        <li class="w3-padding-16 w3-center">Use parenthesis appropriately for the division</li>
+                        <li class="w3-padding-16 w3-center">Example: $-\dfrac{5}{12} + \left(\dfrac{3}{5} \div
+                            \dfrac{7}{10}\right)$ written as (-5/12) + ((3/5) / (7/10)) should give $0.4404761904761905$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{4} * 4(2 + 7) \div -\dfrac{1}{2} *
+                            -\dfrac{1}{3}$ written as (3/4) - 4*(2 + 7) / (-1/2)*(-1/3) should give $-23.25$</li>
+                        <li></li>
+                    </ul>
+
+                    <form id="addSubtractMultiplyDivideDecimals" class="w3-center">
+                        <p><label for="operationsDecimals"></label><textarea name="operationsDecimals"
+                                id="operationsDecimals"
+                                placeholder="You can add, subtract, multiply, and divide any number, decimal, and/or fraction."
+                                required></textarea></p>
+                        =
+                        <p class="array"><label for="answerOperationsDecimals"></label><input type="text"
+                                name="answerOperationsDecimals" id="answerOperationsDecimals" autocomplete="off"
+                                readonly="" placeholder="Answer"></p>
+
+                        <p>
+                            <button onclick="addSubtractMultiplyDivideDecimals()">Calculate</button>
+                            <input type="reset" value="Reset">
+                        </p>
+                    </form>
+                </div>
+                <!-- End Solve Decimals -->
+
+                <!-- Round Decimals -->
+                <div id="RoundDecimals" class="w3-container w3-white w3-padding-16 myLink1">
+                    <h3>Round Decimals</h3>
+                    <ul class="w3-ul">
+                        <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Rounding Decimals
+                            Calculator</li>
+                        <li class="w3-padding-16 w3-center">All inputs should be in decimals (positive or negative
+                            decimals). No integers or fractions please.</li>
+                        <li class="w3-padding-16 w3-center">If you want to round integers, please use the "Rounding
+                            Integers" calculator.</li>
+                        <li class="w3-padding-16 w3-center">The calculator has options for the: decimal value (one value
+                            at a time), the rounding value, and the rounding type.</li>
+                        <li class="w3-padding-16 w3-center">The <b>decimal value</b> and the <b>rounding type</b> is
+                            required.</li>
+                        <li class="w3-padding-16 w3-center">The <u>rounding type</u> could be: <b>decimal places,
+                                ceiling (least integer function), flooring (greatest integer function),
+                                fix (just the integer function), significant digits (significant figures), scientific
+                                notation (exponential notation), and engineering notation.</b></li>
+                        <li class="w3-padding-16 w3-center">Rounding values are needed for the rounding types:
+                            <b>decimal places and significant digits.</b>
+                        </li>
+                        <li class="w3-padding-16 w3-center">However, if you select <b>decimal places</b> as the rounding
+                            type; but did not specify the number of decimal places (rounding value),
+                            then, the calculator will round the decimal value to the nearest integer.</li>
+                        <li class="w3-padding-16 w3-center">The calculator will also round the decimal value to the
+                            nearest integer if you specify "0" as the rounding value.</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" decimal places should give $6$</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to 0 decimal places should give $6$</li>
+                        <li class="w3-padding-16 w3-center">Example: -5.73 to 0 decimal places should give $-6$</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.43 to "blank" decimal places should give $5$</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.43 to 0 decimal places should give $5$</li>
+                        <li class="w3-padding-16 w3-center">Example: -5.43 to 0 decimal places should give $-5$</li>
+                        <li class="w3-padding-16 w3-center">However, if you select <b>significant digits</b> as the
+                            rounding type; but did not specify the number of significant digits (rounding value),
+                            then, the calculator will just return the decimal value you entered.</li>
+                        <li class="w3-padding-16 w3-center">The calculator will also return the decimal value you
+                            entered if you specify "0" as the rounding value.</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" significant digits should give
+                            $5.73$</li>
+                        <li class="w3-padding-16 w3-center">Example: -5.43 to "blank" significant digits should give
+                            $-5.43$</li>
+                        <li class="w3-padding-16 w3-center">Example: 5.43 to 0 significant digits should give $5.43$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: -5.73 to 0 significant digits should give $-5.73$
+                        </li>
+                        <li class="w3-padding-16 w3-center">No rounding values are needed for the rounding types:
+                            <b>ceiling, flooring, fix, scientific notation, and engineering notation.</b>. Just input
+                            the decimal value and select the appropriate rounding type.
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" ceiling (ceil) should give $6$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" ceiling (ceil) should give $-5$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" flooring (floor) should give $5$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" flooring (floor) should give $-6$
+                        </li>
+                        <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" fix should give $5$ </li>
+                        <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" fix should give $-5$ </li>
+                        <li class="w3-padding-16 w3-center">Example: 573 to "blank" scientific notation should give
+                            $5.73 * {10^2}$</li>
+                        <li class="w3-padding-16 w3-center">The calculator outputs it as $5.73e+2$</li>
+                        <li class="w3-padding-16 w3-center">Just know that $5.73e+2$ is the same as $5.73 * {10^2}$</li>
+                        <li></li>
+                    </ul>
+
+                    <form id="roundDecimals" class="w3-center">
+                        <p><label for="decimal"></label>Round <input class="medium" type="text" name="decimal"
+                                id="decimal" autocomplete="off" required>
+                            to
+                            <label for="roundValue"></label><input class="small" type="text" name="roundValue"
+                                id="roundValue" autocomplete="off">
+                            <select id="roundType" required>
+                                <option value=""></option>
+                                <option value="decimalPlaces" id="decimalPlaces">decimal places</option>
+                                <option value="ceiling" id="ceiling">ceiling (ceil)</option>
+                                <option value="flooring" id="flooring">flooring (floor)</option>
+                                <option value="fix" id="fix">fix</option>
+                                <option value="significantDigits" id="significantDigits">significant digits</option>
+                                <option value="scientificNotation" id="scientificNotation">scientific notation</option>
+                                <option value="engineeringNotation" id="engineeringNotation">engineering notation
+                                </option>
+                            </select>
+
+                            =
+                            <label for="roundedDecimals"></label><input class="medium" type="text"
+                                name="roundedDecimals" id="roundedDecimals" autocomplete="off" readonly=""
+                                placeholder="Answer">
+                        </p>
+
+                        <p><button onclick="roundDecimals()">Calculate</button>
+                            <input type="reset" value="Reset">
+                        </p>
+                    </form>
+                </div>
+                <!-- End Round Decimals -->
+
+                <!-- End Tab 2 -->
             </div>
-            <br><br><br><br>
-            
-            <!-- Decimals -->
-            <div class="w3-container w3-hide-small w3-padding-16" id="decimals" style="max-width:1500px">
-                <div>
-                    <h2>Calculators for Decimals</h2>
-                    <div class="w3-bar w3-black">
-                        <button class="w3-bar-item w3-button tablink1" onclick="openLink1(event, 'SolveDecimals');">Decimals</button>
-                        <button class="w3-bar-item w3-button tablink1" onclick="openLink1(event, 'RoundDecimals');">Round Decimals</button>
-                    </div>
+        </div>
+        <!-- End Decimals -->
 
-                    <!-- Tab 2 -->
-                    <!-- Solve Decimals -->
-                    <div id="SolveDecimals" class="w3-container w3-white w3-padding-16 myLink1">
-                        <h3>Solve Decimals</h3>
-                        <ul class="w3-ul">
-                            <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Decimals Calculator</li>
-                            <li class="w3-padding-16 w3-center">All outputs/answers are in integers or decimals.</li>
-                            <li class="w3-padding-16 w3-center">When you input fractions, please type only proper fractions or improper fractions.</li>
-                            <li class="w3-padding-16 w3-center"><b>For mixed numbers</b>, please put the "plus" sign between the integer and the proper fraction.</li>
-                            <li class="w3-padding-16 w3-center">Example: $2\dfrac{3}{4}$ should be typed as 2+3/4.</li>
-                            <li class="w3-padding-16 w3-center"><b>Convert a fraction to a decimal</b>: Just type the fraction and click the "Calculate" button</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{1}{4}$ (written as 1/4)  should give 0.25</li>
-                            <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">It follows the order of operations</li>
-                            <li class="w3-padding-16 w3-center">Example: $3 + \dfrac{5}{9} - 0.7 * \dfrac{2}{5}$ (written as 3 + 5/9 - 0.7 * 2/5) should give $3.2755555555555556$</li>
-                            <li class="w3-padding-16 w3-center"><b>Divide fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">Use parenthesis appropriately</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{(2 + 3)}{4}$ written as ((2 + 3) / 4) should give $1.25$.</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div \dfrac{5}{3}$ (written as (3/5) / (5/3)) should give $0.36$</li>
-                            <li class="w3-padding-16 w3-center">Example: $3 \div 0.3$ (written as 3 / 0.3) should give $10$</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{5} \div 0.3$ (written as (3/5) / 0.3) should give $2$</li>
-                            <li class="w3-padding-16 w3-center"><b>Add, Subtract, Multiply, and Divide fractions, integers, and decimals</b></li>
-                            <li class="w3-padding-16 w3-center">Use parenthesis appropriately for the division</li>
-                            <li class="w3-padding-16 w3-center">Example: $-\dfrac{5}{12} + \left(\dfrac{3}{5} \div \dfrac{7}{10}\right)$ written as (-5/12) + ((3/5) / (7/10)) should give $0.4404761904761905$</li>
-                            <li class="w3-padding-16 w3-center">Example: $\dfrac{3}{4} * 4(2 + 7) \div -\dfrac{1}{2} * -\dfrac{1}{3}$ written as (3/4) - 4*(2 + 7) / (-1/2)*(-1/3) should give $-23.25$</li>
-                            <li></li>
-                        </ul>
+        <br><br><br><br>
+        <!-- Top of the Page -->
+        <div class="w3-container" style="position:relative">
+            <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents/calculators.html"
+                class="w3-button w3-xlarge w3-circle w3-black" style="position:absolute;top:-70px;right:24px">Top</a>
+        </div>
+        <br><br><br><br>
 
-                        <form id="addSubtractMultiplyDivideDecimals" class="w3-center">
-                            <p><label for="operationsDecimals"></label><textarea name="operationsDecimals" id="operationsDecimals" placeholder="You can add, subtract, multiply, and divide any number, decimal, and/or fraction." required></textarea></p>
-                                                         =
-                            <p class="array"><label for="answerOperationsDecimals"></label><input type="text" name="answerOperationsDecimals" id="answerOperationsDecimals" autocomplete="off" readonly="" placeholder="Answer"></p>
-                            
+        <!-- Percents -->
+        <div class="w3-container w3-hide-small w3-padding-16" id="percents" style="max-width:1500px">
+            <div>
+                <h2>Calculators for Percents</h2>
+                <div class="w3-bar w3-black">
+                    <button class="w3-bar-item w3-button tablink2"
+                        onclick="openLink2(event, 'PercentProportion');">Percent Proportion</button>
+                    <button class="w3-bar-item w3-button tablink2" onclick="openLink2(event, 'Sales');">Sales</button>
+                    <button class="w3-bar-item w3-button tablink2" onclick="openLink2(event, 'PercentChange');">Percent
+                        of Change</button>
+                </div>
+
+                <!-- Tab 3 -->
+                <!-- Percent-Proportion -->
+                <div id="PercentProportion" class="w3-container w3-white w3-padding-16 myLink2">
+                    <h3>Percent-Proportion (Percent-Equation) Problems</h3>
+                    <p class="w3-xlarge">
+                        The placeholders (textboxes with words) are readonly...they are where the answers should be.
+                        <br>
+                        The other textboxes (that do not have placeholders) are required. Please type your values in
+                        those textboxes and
+                        click the "Calculate" button. <br>
+                        All answers are integers or decimals for the first three calculators. <br>
+                        If the answer is a decimal and you need to convert it to a fraction, use the
+                        <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents#fractions">Fractions
+                            Calculator</a> <br>
+                        For the fourth calculator (convert a percent to a fraction and a decimal), the answer is a
+                        simplified fraction and a decimal.
+                    </p>
+
+                    <div class="w3-half w3-section">
+                        <form id="percentProprtion1st">
                             <p>
-                                <button onclick="addSubtractMultiplyDivideDecimals()">Calculate</button>
-                                <input type="reset" value="Reset">
-                            </p>                                                                        
-                        </form>
-                    </div>
-                    <!-- End Solve Decimals -->
-
-                    <!-- Round Decimals -->
-                    <div id="RoundDecimals" class="w3-container w3-white w3-padding-16 myLink1">
-                        <h3>Round Decimals</h3>
-                        <ul class="w3-ul">
-                            <li class="yellow w3-hover-black w3-xlarge w3-padding-32 w3-center">Using the Rounding Decimals Calculator</li>
-                            <li class="w3-padding-16 w3-center">All inputs should be in decimals (positive or negative decimals). No integers or fractions please.</li>
-                            <li class="w3-padding-16 w3-center">If you want to round integers, please use the "Rounding Integers" calculator.</li>
-                            <li class="w3-padding-16 w3-center">The calculator has options for the: decimal value (one value at a time), the rounding value, and the rounding type.</li>
-                            <li class="w3-padding-16 w3-center">The <b>decimal value</b> and the <b>rounding type</b> is required.</li>
-                            <li class="w3-padding-16 w3-center">The <u>rounding type</u> could be: <b>decimal places, ceiling (least integer function), flooring (greatest integer function),
-                                    fix (just the integer function), significant digits (significant figures), scientific notation (exponential notation), and engineering notation.</b></li>
-                            <li class="w3-padding-16 w3-center">Rounding values are needed for the rounding types: <b>decimal places and significant digits.</b></li>
-                            <li class="w3-padding-16 w3-center">However, if you select <b>decimal places</b> as the rounding type; but did not specify the number of decimal places (rounding value),
-                                then, the calculator will round the decimal value to the nearest integer.</li>
-                            <li class="w3-padding-16 w3-center">The calculator will also round the decimal value to the nearest integer if you specify "0" as the rounding value.</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" decimal places should give $6$</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to 0 decimal places should give $6$</li>
-                            <li class="w3-padding-16 w3-center">Example: -5.73 to 0 decimal places should give $-6$</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.43 to "blank" decimal places should give $5$</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.43 to 0 decimal places should give $5$</li>
-                            <li class="w3-padding-16 w3-center">Example: -5.43 to 0 decimal places should give $-5$</li>
-                            <li class="w3-padding-16 w3-center">However, if you select <b>significant digits</b> as the rounding type; but did not specify the number of significant digits (rounding value),
-                                then, the calculator will just return the decimal value you entered.</li>
-                            <li class="w3-padding-16 w3-center">The calculator will also return the decimal value you entered if you specify "0" as the rounding value.</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" significant digits should give $5.73$</li>
-                            <li class="w3-padding-16 w3-center">Example: -5.43 to "blank" significant digits should give $-5.43$</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.43 to 0 significant digits should give $5.43$</li>
-                            <li class="w3-padding-16 w3-center">Example: -5.73 to 0 significant digits should give $-5.73$</li>
-                            <li class="w3-padding-16 w3-center">No rounding values are needed for the rounding types: <b>ceiling, flooring, fix, scientific notation, and engineering notation.</b>. Just input the decimal value and select the appropriate rounding type.</li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" ceiling (ceil) should give $6$ </li>
-                            <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" ceiling (ceil) should give $-5$ </li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" flooring (floor) should give $5$ </li>
-                            <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" flooring (floor) should give $-6$ </li>
-                            <li class="w3-padding-16 w3-center">Example: 5.73 to "blank" fix should give $5$ </li>
-                            <li class="w3-padding-16 w3-center">Example: -5.73 to "blank" fix should give $-5$ </li>
-                            <li class="w3-padding-16 w3-center">Example: 573 to "blank" scientific notation should give $5.73 * {10^2}$</li>
-                            <li class="w3-padding-16 w3-center">The calculator outputs it as $5.73e+2$</li>
-                            <li class="w3-padding-16 w3-center">Just know that $5.73e+2$ is the same as $5.73 * {10^2}$</li>
-                            <li></li>
-                        </ul>
-
-                        <form id="roundDecimals" class="w3-center">
-                            <p><label for="decimal"></label>Round <input class="medium" type="text" name="decimal" id="decimal" autocomplete="off" required>
-                                to
-                                <label for="roundValue"></label><input class="small" type="text" name="roundValue" id="roundValue" autocomplete="off">
-                                <select id="roundType" required>
-                                    <option value=""></option>
-                                    <option value="decimalPlaces" id="decimalPlaces">decimal places</option>
-                                    <option value="ceiling" id="ceiling">ceiling (ceil)</option>
-                                    <option value="flooring" id="flooring">flooring (floor)</option>
-                                    <option value="fix" id="fix">fix</option>
-                                    <option value="significantDigits" id="significantDigits">significant digits</option>
-                                    <option value="scientificNotation" id="scientificNotation">scientific notation</option>
-                                    <option value="engineeringNotation" id="engineeringNotation">engineering notation</option>
-                                </select>
-
-                                =
-                                <label for="roundedDecimals"></label><input class="medium" type="text" name="roundedDecimals" id="roundedDecimals" autocomplete="off" readonly="" placeholder="Answer">
+                                <label for="percent1st">What </label><input type="text" name="percent1st"
+                                    id="percent1st" class="answer" readonly placeholder="percent">
+                                <label for="whole1st">of </label><input type="text" name="whole1st" id="whole1st"
+                                    class="long" autocomplete="off" required>
+                                <label for="part1st">is </label><input type="text" name="part1st" id="part1st"
+                                    class="long" autocomplete="off" required>$?$
                             </p>
-
-                            <p><button onclick="roundDecimals()">Calculate</button>
+                            <p class="w3-center">
+                                <button onclick="percentProprtion1st()">Calculate</button>
                                 <input type="reset" value="Reset">
-                            </p>                                                                        
+                            </p>
+                        </form>
+                        <br>
+                        <hr>
+                        <br>
+                        <form id="percentProprtion2nd">
+                            <p>
+                                <label for="part2nd"></label><input type="text" name="part2nd" id="part2nd" class="long"
+                                    autocomplete="off" required>
+                                <label for="percent2nd">is </label><input type="text" name="percent2nd" id="percent2nd"
+                                    class="long" autocomplete="off" required>$\%$
+                                <label for="whole2nd">of </label><input type="text" name="whole2nd" id="whole2nd"
+                                    class="answer" readonly placeholder="what">$?$
+                            </p>
+                            <p class="w3-center">
+                                <button onclick="percentProprtion2nd()">Calculate</button>
+                                <input type="reset" value="Reset">
+                            </p>
                         </form>
                     </div>
-                    <!-- End Round Decimals -->
 
-                    <!-- End Tab 2 -->
+                    <div class="w3-half w3-section">
+                        <form id="percentProprtion3rd">
+                            <p>
+                                <label for="part3rd"></label><input type="text" name="part3rd" id="part3rd"
+                                    class="answer" readonly placeholder="What">
+                                <label for="percent3rd">is </label><input type="text" name="percent3rd" id="percent3rd"
+                                    class="long" autocomplete="off" required>$\%$
+                                <label for="whole3rd">of </label><input type="text" name="whole3rd" id="whole3rd"
+                                    class="long" autocomplete="off" required>$?$
+                            </p>
+                            <p class="w3-center">
+                                <button onclick="percentProprtion3rd()">Calculate</button>
+                                <input type="reset" value="Reset">
+                            </p>
+                        </form>
+                        <br>
+                        <hr>
+                        <br>
+                        <form id="percentProprtion4th">
+                            <div class="w3-center">
+                                <p><label for="percent4th"></label><input type="text" name="percent4th" id="percent4th"
+                                        class="long" autocomplete="off" required>$\%$</p>
+                                <p class="fraction"> $=$
+                                    <span><label for="part4th"></label><input class="answer" type="text" name="part4th"
+                                            id="part4th" readonly placeholder="part"></span>
+                                    <span class="bar"></span>
+                                    <span class="denominator"><label for="whole4th"></label><input class="answer"
+                                            type="text" name="whole4th" id="whole4th" readonly
+                                            placeholder="whole"></span>
+                                </p>
+                                <p>$=$ <label for="decimal4th"></label><input type="text" name="decimal4th"
+                                        id="decimal4th" class="answer" readonly placeholder="decimal"></p>
+                            </div>
+                            <p class="w3-center">
+                                <button onclick="percentProprtion4th()">Calculate</button>
+                                <input type="reset" value="Reset">
+                            </p>
+                        </form>
+                    </div>
                 </div>
-            </div>
-            <!-- End Decimals -->
+                <!-- End Percent-Proportion -->
 
-            <br><br><br><br>
-            <!-- Top of the Page -->
-            <div class="w3-container" style="position:relative">
-                <a href="https://fractions-decimals-percents.appspot.com/calculators.html" class="w3-button w3-xlarge w3-circle w3-black"
-                   style="position:absolute;top:-70px;right:24px">Top</a>
-            </div>
-            <br><br><br><br>
-            
-            <!-- Percents -->
-            <div class="w3-container w3-hide-small w3-padding-16" id="percents" style="max-width:1500px">
-                <div>
-                    <h2>Calculators for Percents</h2>
-                    <div class="w3-bar w3-black">
-                        <button class="w3-bar-item w3-button tablink2" onclick="openLink2(event, 'PercentProportion');">Percent Proportion</button>
-                        <button class="w3-bar-item w3-button tablink2" onclick="openLink2(event, 'Sales');">Sales</button>
-                        <button class="w3-bar-item w3-button tablink2" onclick="openLink2(event, 'PercentChange');">Percent of Change</button>
+                <!-- Sales -->
+                <div class="w3-row-padding w3-container w3-white w3-padding-16 myLink2" id="Sales">
+                    <h3>Sales/Business/Retail/Wholesale/Markup/Discount/Coupon/Profit/Loss</h3>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="olive w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent sales tax
+                                <br>
+                                <u>To Find:</u> sales tax amount, selling price
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales1st" class="w3-padding">
+                                    <p><label for="initialPrice1st">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice1st" id="initialPrice1st" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <label for="salesTax1st">The sales tax is </label><input type="text"
+                                            name="salesTax1st" id="salesTax1st" class="long" autocomplete="off"
+                                            required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales1st()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message1st"></div>
+                                </form>
+                            </li>
+                        </ul>
                     </div>
 
-                    <!-- Tab 3 -->
-                    <!-- Percent-Proportion -->
-                    <div id="PercentProportion" class="w3-container w3-white w3-padding-16 myLink2">
-                        <h3>Percent-Proportion (Percent-Equation) Problems</h3>
-                        <p class="w3-xlarge">
-                            The placeholders (textboxes with words) are readonly...they are where the answers should be. <br>
-                            The other textboxes (that do not have placeholders) are required. Please type your values in those textboxes and
-                            click the "Calculate" button. <br>
-                            All answers are integers or decimals for the first three calculators. <br>
-                            If the answer is a decimal and you need to convert it to a fraction, use the 
-                            <a href="www.fractions-decimals-percents.appspot.com/calculators.html#fractions">Fractions Calculator</a> <br>
-                            For the fourth calculator (convert a percent to a fraction and a decimal), the answer is a simplified fraction and a decimal.
-                        </p>
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="green w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or
+                                discount <br>
+                                <u>To Find:</u> markup or discount amount, selling price
+                            </li>
 
-                        <div class="w3-half w3-section">
-                            <form id="percentProprtion1st">
-                                <p>
-                                    <label for="percent1st">What </label><input type="text" name="percent1st" id="percent1st" class="answer" readonly placeholder="percent">
-                                    <label for="whole1st">of </label><input type="text" name="whole1st" id="whole1st" class="long" autocomplete="off" required>
-                                    <label for="part1st">is </label><input type="text" name="part1st" id="part1st" class="long" autocomplete="off" required>$?$
-                                </p>                                      
-                                <p class="w3-center">
-                                    <button onclick="percentProprtion1st()">Calculate</button>
-                                    <input type="reset" value="Reset">
-                                </p>
-                            </form>
-                            <br>
-                            <hr>
-                            <br>
-                            <form id="percentProprtion2nd">
-                                <p>
-                                    <label for="part2nd"></label><input type="text" name="part2nd" id="part2nd" class="long" autocomplete="off" required>
-                                    <label for="percent2nd">is </label><input type="text" name="percent2nd" id="percent2nd" class="long" autocomplete="off" required>$\%$
-                                    <label for="whole2nd">of </label><input type="text" name="whole2nd" id="whole2nd" class="answer" readonly placeholder="what">$?$
-                                </p>                                      
-                                <p class="w3-center">
-                                    <button onclick="percentProprtion2nd()">Calculate</button>
-                                    <input type="reset" value="Reset">
-                                </p>
-                            </form>
-                        </div>
+                            <li class="w3-padding-16 white">
+                                <form id="sales2nd" class="w3-padding">
+                                    <p><label for="initialPrice2nd">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice2nd" id="initialPrice2nd" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask2ndUnit" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask2nd"></label><input type="text" name="ask2nd" id="ask2nd"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
 
-                        <div class="w3-half w3-section">
-                            <form id="percentProprtion3rd">
-                                <p>
-                                    <label for="part3rd"></label><input type="text" name="part3rd" id="part3rd" class="answer" readonly placeholder="What">
-                                    <label for="percent3rd">is </label><input type="text" name="percent3rd" id="percent3rd" class="long" autocomplete="off" required>$\%$
-                                    <label for="whole3rd">of </label><input type="text" name="whole3rd" id="whole3rd" class="long" autocomplete="off" required>$?$
-                                </p>                                      
-                                <p class="w3-center">
-                                    <button onclick="percentProprtion3rd()">Calculate</button>
-                                    <input type="reset" value="Reset">
-                                </p>
-                            </form>
-                            <br>
-                            <hr>
-                            <br>
-                            <form id="percentProprtion4th">
-                                <div class="w3-center">
-                                    <p><label for="percent4th"></label><input type="text" name="percent4th" id="percent4th" class="long" autocomplete="off" required>$\%$</p>
-                                    <p class="fraction"> $=$
-                                        <span><label for="part4th"></label><input class="answer" type="text" name="part4th" id="part4th" readonly placeholder="part"></span>
-                                        <span class="bar"></span>
-                                        <span class="denominator"><label for="whole4th"></label><input class="answer" type="text" name="whole4th" id="whole4th" readonly placeholder="whole"></span>
-                                    </p> 
-                                    <p>$=$ <label for="decimal4th"></label><input type="text" name="decimal4th" id="decimal4th" class="answer" readonly placeholder="decimal"></p>
-                                </div>                                       
-                                <p class="w3-center">
-                                    <button onclick="percentProprtion4th()">Calculate</button>
-                                    <input type="reset" value="Reset">
-                                </p>
-                            </form>
-                        </div>
+                                    <p class="w3-center">
+                                        <button onclick="sales2nd()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message2nd"></div>
+                                </form>
+                            </li>
+                        </ul>
                     </div>
-                    <!-- End Percent-Proportion -->
-                    
-                    <!-- Sales -->
-                    <div class="w3-row-padding w3-container w3-white w3-padding-16 myLink2" id="Sales">
-                       <h3>Sales/Business/Retail/Wholesale/Markup/Discount/Coupon/Profit/Loss</h3>
 
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="olive w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent sales tax <br>
-                                    <u>To Find:</u> sales tax amount, selling price
-                                </li>
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="darkblue w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent sales tax
+                                <br>
+                                <u>To Find:</u> initial price, sales tax amount
+                            </li>
 
-                                <li class="w3-padding-16 white">
-                                    <form id="sales1st" class="w3-padding">
-                                        <p><label for="initialPrice1st">The initial price is $\$$</label><input type="text" name="initialPrice1st" id="initialPrice1st" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <label for="salesTax1st">The sales tax is </label><input type="text" name="salesTax1st" id="salesTax1st" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales1st()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message1st"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
+                            <li class="w3-padding-16 white">
+                                <form id="sales3rd" class="w3-padding">
+                                    <p><label for="sellingPrice3rd">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice3rd" id="sellingPrice3rd" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <label for="salesTax3rd">The sales tax is </label><input type="text"
+                                            name="salesTax3rd" id="salesTax3rd" class="long" autocomplete="off"
+                                            required>$\%$
+                                    </p>
 
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="green w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or discount <br>
-                                    <u>To Find:</u> markup or discount amount, selling price
-                                </li>
+                                    <p class="w3-center">
+                                        <button onclick="sales3rd()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
 
-                                <li class="w3-padding-16 white">
-                                    <form id="sales2nd" class="w3-padding">
-                                        <p><label for="initialPrice2nd">The initial price is $\$$</label><input type="text" name="initialPrice2nd" id="initialPrice2nd" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask2ndUnit" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask2nd"></label><input type="text" name="ask2nd" id="ask2nd" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales2nd()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message2nd"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="darkblue w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent sales tax <br>
-                                    <u>To Find:</u> initial price, sales tax amount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales3rd" class="w3-padding">
-                                        <p><label for="sellingPrice3rd">The selling price is $\$$</label><input type="text" name="sellingPrice3rd" id="sellingPrice3rd" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <label for="salesTax3rd">The sales tax is </label><input type="text" name="salesTax3rd" id="salesTax3rd" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales3rd()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message3rd"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="yellow w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent markup or discount <br>
-                                    <u>To Find:</u> initial price, markup or discount amount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales4th" class="w3-padding">
-                                        <p><label for="sellingPrice4th">The selling price is $\$$</label><input type="text" name="sellingPrice4th" id="sellingPrice4th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask4thUnit" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask4th"></label><input type="text" name="ask4th" id="ask4th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales4th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message4th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="purple w3-xlarge w3-padding-32"><u>Given:</u> initial price, selling price <br>
-                                    <u>To Find:</u> sales tax, sales tax amount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales5th" class="w3-padding">
-                                        <p><label for="initialPrice5th">The initial price is $\$$</label><input type="text" name="initialPrice5th" id="initialPrice5th" class="middle" autocomplete="off" required></p>
-                                        <p><label for="sellingPrice5th">The selling price is $\$$</label><input type="text" name="sellingPrice5th" id="sellingPrice5th" class="middle" autocomplete="off" required></p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales5th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message5th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="red w3-xlarge w3-padding-32"><u>Given:</u> initial price, selling price <br>
-                                    <u>To Find:</u> markup/discount, amount of markup/discount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales6th" class="w3-padding">
-                                        <p><label for="initialPrice6th">The initial price is $\$$</label><input type="text" name="initialPrice6th" id="initialPrice6th" class="middle" autocomplete="off" required></p>
-                                        <p><label for="sellingPrice6th">The selling price is $\$$</label><input type="text" name="sellingPrice6th" id="sellingPrice6th" class="middle" autocomplete="off" required></p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales6th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message6th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                       
-                       <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="cornsilk w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or discount, percent sales tax <br>
-                                    <u>To Find:</u> markup or discount amount, intermediate price, sales tax amount, selling price
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales7th" class="w3-padding">
-                                        <p><label for="initialPrice7th">The initial price is $\$$</label><input type="text" name="initialPrice7th" id="initialPrice7th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask7thUnit" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask7th"></label><input type="text" name="ask7th" id="ask7th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p>
-                                            <label for="salesTax7th">The sales tax is </label><input type="text" name="salesTax7th" id="salesTax7th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales7th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message7th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                       
-                       <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="brown w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent markup or discount, percent sales tax <br>
-                                    <u>To Find:</u> initial price, markup or discount amount, intermediate price, sales tax amount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales8th" class="w3-padding">
-                                        <p><label for="sellingPrice8th">The selling price is $\$$</label><input type="text" name="sellingPrice8th" id="sellingPrice8th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask8thUnit" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask8th"></label><input type="text" name="ask8th" id="ask8th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p>
-                                            <label for="salesTax8th">The sales tax is </label><input type="text" name="salesTax8th" id="salesTax8th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales8th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message8th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                       
-                       <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="cyan w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or discount, selling price <br><br>
-                                    <u>To Find:</u> markup or discount amount, intermediate price, percent sales tax, sales tax amount
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales9th" class="w3-padding">
-                                        <p><label for="initialPrice9th">The initial price is $\$$</label><input type="text" name="initialPrice9th" id="initialPrice9th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask9thUnit" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask9th"></label><input type="text" name="ask9th" id="ask9th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p><label for="sellingPrice9th">The selling price is $\$$</label><input type="text" name="sellingPrice9th" id="sellingPrice9th" class="middle" autocomplete="off" required></p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales9th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message9th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-
-                       <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="linen w3-xlarge w3-padding-32"><u>Given:</u> initial price, first percent markup or discount, second percent markup or discount <br>
-                                    <u>To Find:</u> first markup or discount amount, intermediate price, second markup or discount amount, selling price
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales10th" class="w3-padding">
-                                        <p><label for="initialPrice10th">The initial price is $\$$</label><input type="text" name="initialPrice10th" id="initialPrice10th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask10thUnit1" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask10th1"></label><input type="text" name="ask10th1" id="ask10th1" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p>
-                                            <select id="ask10thUnit2" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask10th2"></label><input type="text" name="ask10th2" id="ask10th2" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales10th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message10th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                       
-                        <div class="w3-half w3-section">
-                            <ul class="w3-ul w3-card w3-hover-shadow">
-                                <li class="lime w3-xlarge w3-padding-32"><u>Given:</u> initial price, first percent markup or discount, second percent markup or discount, percent sales tax <br>
-                                    <u>To Find:</u> first markup or discount amount, first intermediate price, second markup or discount amount, second intermediate price, sales tax amount, selling price
-                                </li>
-
-                                <li class="w3-padding-16 white">
-                                    <form id="sales11th" class="w3-padding">
-                                        <p><label for="initialPrice11th">The initial price is $\$$</label><input type="text" name="initialPrice11th" id="initialPrice11th" class="middle" autocomplete="off" required></p>
-                                        <p>
-                                            <select id="ask11thUnit1" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask11th1"></label><input type="text" name="ask11th1" id="ask11th1" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p>
-                                            <select id="ask11thUnit2" class="long" required>
-                                                <option value=""></option>
-                                                <option value="markup" id="markup">Markup</option>
-                                                <option value="discount" id="discount">Discount</option>
-                                            </select> is 
-                                            <label for="ask11th2"></label><input type="text" name="ask11th2" id="ask11th2" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                                        <p>
-                                            <label for="salesTax11th">The sales tax is </label><input type="text" name="salesTax11th" id="salesTax11th" class="long" autocomplete="off" required>$\%$
-                                        </p>
-                            
-                                        <p class="w3-center">
-                                            <button onclick="sales11th()">Calculate</button>
-                                            <input type="reset" value="Reset">
-                                        </p>
-                                                                                
-                                        <div id="message11th"></div>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                       
-                       
+                                    <div id="message3rd"></div>
+                                </form>
+                            </li>
+                        </ul>
                     </div>
-                    <!-- End Sales -->
-                    
-                    <div id="PercentChange" class="w3-container w3-white w3-padding-16 myLink2">
-                        <h3>Being Developed</h3>
-                        <p>
-                        
-                            <i>
-                                Still in development <br>
-                                Please check back later
-                            </i>
-                        
-                        </p>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="yellow w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent markup or
+                                discount <br>
+                                <u>To Find:</u> initial price, markup or discount amount
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales4th" class="w3-padding">
+                                    <p><label for="sellingPrice4th">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice4th" id="sellingPrice4th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask4thUnit" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask4th"></label><input type="text" name="ask4th" id="ask4th"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales4th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message4th"></div>
+                                </form>
+                            </li>
+                        </ul>
                     </div>
-                    
-                    <!-- End Tab 3 -->
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="purple w3-xlarge w3-padding-32"><u>Given:</u> initial price, selling price <br>
+                                <u>To Find:</u> sales tax, sales tax amount
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales5th" class="w3-padding">
+                                    <p><label for="initialPrice5th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice5th" id="initialPrice5th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p><label for="sellingPrice5th">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice5th" id="sellingPrice5th" class="middle"
+                                            autocomplete="off" required></p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales5th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message5th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="red w3-xlarge w3-padding-32"><u>Given:</u> initial price, selling price <br>
+                                <u>To Find:</u> markup/discount, amount of markup/discount
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales6th" class="w3-padding">
+                                    <p><label for="initialPrice6th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice6th" id="initialPrice6th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p><label for="sellingPrice6th">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice6th" id="sellingPrice6th" class="middle"
+                                            autocomplete="off" required></p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales6th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message6th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="cornsilk w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or
+                                discount, percent sales tax <br>
+                                <u>To Find:</u> markup or discount amount, intermediate price, sales tax amount, selling
+                                price
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales7th" class="w3-padding">
+                                    <p><label for="initialPrice7th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice7th" id="initialPrice7th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask7thUnit" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask7th"></label><input type="text" name="ask7th" id="ask7th"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p>
+                                        <label for="salesTax7th">The sales tax is </label><input type="text"
+                                            name="salesTax7th" id="salesTax7th" class="long" autocomplete="off"
+                                            required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales7th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message7th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="brown w3-xlarge w3-padding-32"><u>Given:</u> selling price, percent markup or
+                                discount, percent sales tax <br>
+                                <u>To Find:</u> initial price, markup or discount amount, intermediate price, sales tax
+                                amount
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales8th" class="w3-padding">
+                                    <p><label for="sellingPrice8th">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice8th" id="sellingPrice8th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask8thUnit" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask8th"></label><input type="text" name="ask8th" id="ask8th"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p>
+                                        <label for="salesTax8th">The sales tax is </label><input type="text"
+                                            name="salesTax8th" id="salesTax8th" class="long" autocomplete="off"
+                                            required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales8th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message8th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="cyan w3-xlarge w3-padding-32"><u>Given:</u> initial price, percent markup or
+                                discount, selling price <br><br>
+                                <u>To Find:</u> markup or discount amount, intermediate price, percent sales tax, sales
+                                tax amount
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales9th" class="w3-padding">
+                                    <p><label for="initialPrice9th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice9th" id="initialPrice9th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask9thUnit" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask9th"></label><input type="text" name="ask9th" id="ask9th"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p><label for="sellingPrice9th">The selling price is $\$$</label><input type="text"
+                                            name="sellingPrice9th" id="sellingPrice9th" class="middle"
+                                            autocomplete="off" required></p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales9th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message9th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="linen w3-xlarge w3-padding-32"><u>Given:</u> initial price, first percent markup
+                                or discount, second percent markup or discount <br>
+                                <u>To Find:</u> first markup or discount amount, intermediate price, second markup or
+                                discount amount, selling price
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales10th" class="w3-padding">
+                                    <p><label for="initialPrice10th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice10th" id="initialPrice10th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask10thUnit1" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask10th1"></label><input type="text" name="ask10th1" id="ask10th1"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p>
+                                        <select id="ask10thUnit2" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask10th2"></label><input type="text" name="ask10th2" id="ask10th2"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales10th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message10th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="w3-half w3-section">
+                        <ul class="w3-ul w3-card w3-hover-shadow">
+                            <li class="lime w3-xlarge w3-padding-32"><u>Given:</u> initial price, first percent markup
+                                or discount, second percent markup or discount, percent sales tax <br>
+                                <u>To Find:</u> first markup or discount amount, first intermediate price, second markup
+                                or discount amount, second intermediate price, sales tax amount, selling price
+                            </li>
+
+                            <li class="w3-padding-16 white">
+                                <form id="sales11th" class="w3-padding">
+                                    <p><label for="initialPrice11th">The initial price is $\$$</label><input type="text"
+                                            name="initialPrice11th" id="initialPrice11th" class="middle"
+                                            autocomplete="off" required></p>
+                                    <p>
+                                        <select id="ask11thUnit1" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask11th1"></label><input type="text" name="ask11th1" id="ask11th1"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p>
+                                        <select id="ask11thUnit2" class="long" required>
+                                            <option value=""></option>
+                                            <option value="markup" id="markup">Markup</option>
+                                            <option value="discount" id="discount">Discount</option>
+                                        </select> is
+                                        <label for="ask11th2"></label><input type="text" name="ask11th2" id="ask11th2"
+                                            class="long" autocomplete="off" required>$\%$
+                                    </p>
+                                    <p>
+                                        <label for="salesTax11th">The sales tax is </label><input type="text"
+                                            name="salesTax11th" id="salesTax11th" class="long" autocomplete="off"
+                                            required>$\%$
+                                    </p>
+
+                                    <p class="w3-center">
+                                        <button onclick="sales11th()">Calculate</button>
+                                        <input type="reset" value="Reset">
+                                    </p>
+
+                                    <div id="message11th"></div>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+
+
                 </div>
-            </div>
-            <!-- End Percents -->
-            
-            <br><br><br><br>
-            <!-- Top of the Page -->
-            <div class="w3-container" style="position:relative">
-                <a href="https://fractions-decimals-percents.appspot.com/calculators.html" class="w3-button w3-xlarge w3-circle w3-black"
-                   style="position:absolute;top:-70px;right:24px">Top</a>
-            </div>
-            <br><br><br><br>
-            
-            <!-- TI-84 Graphing Calculator -->
-            <div class="w3-container w3-hide-small w3-padding-16" id="graphingCalculatorTI84" style="max-width:1500px">
-                <div>
-                    <h2>TI-84 Graphing Calculator</h2>
-                    <div class="w3-bar w3-black">
-                        <button class="w3-bar-item w3-button tablink5" onclick="openLink5(event, 'GraphingCalculator');">TI-84 Graphing Calculator</button>
-                        <button class="w3-bar-item w3-button tablink5" onclick="openLink5(event, 'Resources');">Resources</button>
-                    </div>
+                <!-- End Sales -->
 
-                    <!-- Tab 6 -->
-                    <div id="GraphingCalculator" class="w3-container w3-white w3-padding-16 myLink5">
-                        <h3>Make a Table of Values, Graph and Trace Functions Using the TI-84 Calculator</h3>
-                        <p>
-                            <u>To use the calculator, please:</u> <br>
-                            (1.) Visit the link: <a href ="http://media.pearsoncmg.com/aw/aw_mml_shared_1/gc_tutorial/start.html" target="_blank" class="w3-bar-item w3-button w3-hover-black links">TI-84 Calculator</a> <br>
-                            (2.) Click "The Basics" folder. <br>
-                            (3.) Click the link of "whatever you want to do". <br>
-                            (4.) Follow the directions as illustrated by the "blinking light". <br> 
-                        </p>
-                    </div>
+                <div id="PercentChange" class="w3-container w3-white w3-padding-16 myLink2">
+                    <h3>Being Developed</h3>
+                    <p>
 
+                        <i>
+                            Still in development <br>
+                            Please check back later
+                        </i>
 
-                    <!-- End Tab 6 -->
+                    </p>
                 </div>
+
+                <!-- End Tab 3 -->
             </div>
-            <!-- End TI-84 Graphing Calculator -->
-
-
-
-            <!-- End Page Content -->
         </div>
+        <!-- End Percents -->
 
-        
-        <!-- Footer -->
-        <footer class="w3-center white w3-padding-48">
-            <a href="https://www.youtube.com/c/samueldominicchukwuemeka" title="Subscribe to my YouTube channel" target="_blank"><img src="images/youtube.png" alt="Subscribe to my YouTube channel" /></a>
-            <a href="https://twitter.com/samdom4peace" title="Follow me on twitter" target="_blank"><img src="images/twitter.png" alt="Follow me on twitter" /></a>
-            <a href="http://samueldominicchukwuemeka.blogspot.com/?view=flipcard" title="Subscribe and follow my blog" target="_blank"><img src="images/blogger.jpg" alt="Subscribe and follow my blog"/></a>
-            <div id="google_translate_element"></div><script type="text/javascript">
-                function googleTranslateElementInit() {
-                    new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, gaTrack: true, gaId: 'UA-119891959-1'}, 'google_translate_element');
-                }
-            </script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-            <p>&copy; 2019&nbsp;<a href="https://www.chukwuemekasamuel.com/" target="_blank">Samdom4Peace</a>&nbsp;Designs.</p>
-        </footer>
-        <!-- End Footer -->
+        <br><br><br><br>
+        <!-- Top of the Page -->
+        <div class="w3-container" style="position:relative">
+            <a href="https://samuelchukwuemeka.github.io/fractions-decimals-percents/calculators.html"
+                class="w3-button w3-xlarge w3-circle w3-black" style="position:absolute;top:-70px;right:24px">Top</a>
+        </div>
+        <br><br><br><br>
 
-        <script src="scripts/messages10.js"></script>
-        <script src="scripts/calculators.js"></script>
-        <script src="scripts/fractions.js"></script>
-        <script src="scripts/decimals.js"></script>
-        <script src="scripts/percents.js"></script>
-        <script type="text/x-mathjax-config">
+        <!-- TI-84 Graphing Calculator -->
+        <div class="w3-container w3-hide-small w3-padding-16" id="graphingCalculatorTI84" style="max-width:1500px">
+            <div>
+                <h2>TI-84 Graphing Calculator</h2>
+                <div class="w3-bar w3-black">
+                    <button class="w3-bar-item w3-button tablink5"
+                        onclick="openLink5(event, 'GraphingCalculator');">TI-84 Graphing Calculator</button>
+                    <button class="w3-bar-item w3-button tablink5"
+                        onclick="openLink5(event, 'Resources');">Resources</button>
+                </div>
+
+                <!-- Tab 6 -->
+                <div id="GraphingCalculator" class="w3-container w3-white w3-padding-16 myLink5">
+                    <h3>Make a Table of Values, Graph and Trace Functions Using the TI-84 Calculator</h3>
+                    <p>
+                        <u>To use the calculator, please:</u> <br>
+                        (1.) Visit the link: <a
+                            href="http://media.pearsoncmg.com/aw/aw_mml_shared_1/gc_tutorial/start.html" target="_blank"
+                            class="w3-bar-item w3-button w3-hover-black links">TI-84 Calculator</a> <br>
+                        (2.) Click "The Basics" folder. <br>
+                        (3.) Click the link of "whatever you want to do". <br>
+                        (4.) Follow the directions as illustrated by the "blinking light". <br>
+                    </p>
+                </div>
+
+
+                <!-- End Tab 6 -->
+            </div>
+        </div>
+        <!-- End TI-84 Graphing Calculator -->
+
+
+
+        <!-- End Page Content -->
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="w3-center white w3-padding-48">
+        <a href="https://www.youtube.com/c/samueldominicchukwuemeka" title="Subscribe to my YouTube channel"
+            target="_blank"><img src="images/youtube.png" alt="Subscribe to my YouTube channel" /></a>
+        <a href="https://twitter.com/samdom4peace" title="Follow me on twitter" target="_blank"><img
+                src="images/twitter.png" alt="Follow me on twitter" /></a>
+        <a href="http://samueldominicchukwuemeka.blogspot.com/?view=flipcard" title="Subscribe and follow my blog"
+            target="_blank"><img src="images/blogger.jpg" alt="Subscribe and follow my blog" /></a>
+        <div id="google_translate_element"></div>
+        <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, gaTrack: true, gaId: 'UA-119891959-1' }, 'google_translate_element');
+            }
+        </script>
+        <script type="text/javascript"
+            src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+        <p>&copy; 2019&nbsp;<a href="https://www.chukwuemekasamuel.com/" target="_blank">Samdom4Peace</a>&nbsp;Designs.
+        </p>
+    </footer>
+    <!-- End Footer -->
+
+    <script src="scripts/messages10.js"></script>
+    <script src="scripts/calculators.js"></script>
+    <script src="scripts/fractions.js"></script>
+    <script src="scripts/decimals.js"></script>
+    <script src="scripts/percents.js"></script>
+    <script type="text/x-mathjax-config">
             MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
         </script>
-        <script type="text/javascript" async
-                src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML">
+    <script type="text/javascript" async
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML">
         </script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/4.0.0/math.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/4.0.0/math.min.js"></script>
 
 
-    </body>
+</body>
+
 </html>

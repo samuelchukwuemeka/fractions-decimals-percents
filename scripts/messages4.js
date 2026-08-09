@@ -2,9 +2,8 @@
 // www.samuelchukwuemeka.com
 // www.chukwuemekasamuel.com
 // www.samdomforpeace.com
-// www.fractions-decimals-percents.appspot.com/decimals.html
-// www.chukwuemeka-samuel.appspot.com
-// www.samdomforpeace.appspot.com
+// https://samuelchukwuemeka.github.io/fractions-decimals-percents//decimals.html
+
 // message 4
 
 

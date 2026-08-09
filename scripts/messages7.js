@@ -1,10 +1,10 @@
 // Copyright 2018 - Samuel Dominic Chukwuemeka (Samdom For Peace)
 // www.samuelchukwuemeka.com
 // www.chukwuemekasamuel.com
-// www.chukwuemeka-samuel.appspot.com
+
 // www.samdomforpeace.com
-// www.samdomforpeace.appspot.com
-// www.fractions-decimals-percents.appspot.com/percents.html
+
+// https://samuelchukwuemeka.github.io/fractions-decimals-percents//percents.html
 // message 7
 
 

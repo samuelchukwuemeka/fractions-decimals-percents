@@ -2,9 +2,7 @@
 // www.samuelchukwuemeka.com
 // www.chukwuemekasamuel.com
 // www.samdomforpeace.com
-// www.expressions-equations.appspot.com/quadraticEquations.html
-// www.chukwuemeka-samuel.appspot.com
-// www.samdomforpeace.appspot.com
+
 // message 5
 
 
